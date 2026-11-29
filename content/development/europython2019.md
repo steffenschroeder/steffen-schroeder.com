@@ -51,7 +51,7 @@ World War II.
 
 Paul gave an extremely entertaining talk about the early days of python.
 By showing some news group entries and just telling a lot of "funny stories", he took us through a very short-while
-travel though the early days of the python community
+travel though the early days of the python community. And I might have a cameo as session host.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vyz7zdGiPVY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
