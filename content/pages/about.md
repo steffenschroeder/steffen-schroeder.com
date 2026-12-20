@@ -4,7 +4,7 @@ Status: Published
 
 This is the personal page of Steffen Schröder.
 
-<img alt="Picture of Steffen Schröder" src="https://pbs.twimg.com/profile_images/518866260193329152/1utm5ofv_400x400.jpeg" title="Steffen Schröder"/>
+<img alt="Picture of Steffen Schröder" src="https://avatars.githubusercontent.com/u/5063791?v=4" title="Steffen Schröder"/>
 
 I'm writing software since I am 15 years old.
 Having started with Visual Basic and later learning Delphi, C++, Perl, I'm using Java, JavaScript and Python on a professional level.
